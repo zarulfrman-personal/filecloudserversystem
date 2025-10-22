@@ -14,7 +14,7 @@ const os = require('os');
 const path = require('path');
 
 const SERVER_URL = process.env.SERVER_URL || 'http://localhost:3000';
-const CLIENT_ID = /*process.env.CLIENT_ID ||*/ process.argv[2] || 'restaurant-01';
+const CLIENT_ID = process.argv[2] || 'restaurant-01';
 const CHUNK_SIZE = parseInt(process.env.CHUNK_SIZE, 10) || 64 * 1024; // 64KB
 
 // Connect to server
